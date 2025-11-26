@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "bootstraper", "bootstraper", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "modules", "modules", "{2F79F055-B275-47D3-8D9B-EFD5EF96493D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "shared", "shared", "{E88AF02F-64F7-458B-910E-B552A45BD6B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "api", "bootstraper\api\api.csproj", "{C413639B-563D-4870-8A24-237249C514F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C413639B-563D-4870-8A24-237249C514F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C413639B-563D-4870-8A24-237249C514F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C413639B-563D-4870-8A24-237249C514F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C413639B-563D-4870-8A24-237249C514F0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C413639B-563D-4870-8A24-237249C514F0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1A4968D1-8068-4976-B6C2-4E08B60C14C0}
+	EndGlobalSection
+EndGlobal
